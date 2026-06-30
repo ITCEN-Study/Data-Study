@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta charset="utf-8">
+	<meta property="og:url" content="https://100.daum.net/WEB-INF/tiles/layout.jsp?sort=vcnt&amp;index=&amp;page=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="&#49464;&#44228;&#47928;&#54617;&#51204;&#51665;">
+<meta property="og:image" content="https://t1.daumcdn.net/encyclop/common/OG_img_2depth.png">
+<meta property="og:site_name" content="다음 백과">
+<meta property="og:description" content="&#49688;&#48177; &#45380;&#50640; &#44152;&#52432; &#49688;&#47566;&#51008; &#49324;&#46988;&#46308;&#51060; &#52286;&#50500; &#51069;&#45716; &#44256;&#51204;&#50640;&#45716; &#49884;&#45824;&#50752; &#51109;&#49548;&#47484; &#52488;&#50900;&#54616;&#45716; &#51648;&#49885;&#44284; &#51648;&#54812;&#44032; &#45812;&#44200; &#51080;&#45796;. &#48124;&#51020;&#49324; &#49464;&#44228;&#47928;&#54617;&#51204;&#51665;&#51008; &#44256;&#45824; &#44536;&#47532;&#49828; &#49884;&#45824;&#48512;&#53552; 20&#49464;&#44592;&#44620;&#51648;, &#50976;&#47101;&#50640;&#49436;&#48512;&#53552; &#51473;&#45224;&#48120;&#50752; &#50500;&#49884;&#50500;&#44620;&#51648;, &#50724;&#48708;&#46356;&#50864;&#49828;&#50752; &#49520;&#51061;&#49828;&#54588;&#50612;&#48512;&#53552; &#50724;&#47476;&#54620; &#54028;&#47925;&#44284; &#52824;&#45572;&#50500; &#50500;&#52404;&#48288;&#44620;&#51648;, &#51204; &#49884;&#45824;&#50752; &#51204; &#49464;&#44228;&#47484; &#50500;&#50872;&#47084; &#44032;&#51109; &#46832;&#50612;&#45212; &#51089;&#54408;&#51012; &#49440;&#51221;&#54644; &#50724;&#45720;&#51032; &#46021;&#51088;&#46308;&#51060; &#51069;&#51012; &lsquo;21&#49464;&#44592;&#51032; &#44256;&#51204;&rsquo;&#51012; &#47564;&#46308;&#44256;&#51088; &#54620;&#45796;.">
+
+<meta name="tiara:deployment" content="production"/>
+<meta name="tiara:svcdomain" content="100.daum.net"/>
+<meta name="tiara:page" content="sourceEntryList"/>
+<meta name="tiara:section" content="encyclopedia"/>
+<meta name="tiara:page-meta" content='{ "id": "829", "type": "book", "name": "세계문학전집"}'/>
+
+<link rel="shortcut icon" href="//search1.daumcdn.net/search/statics/common/img/2026/0303/favicon.ico" />
+	<title>세계문학전집 - Daum 백과</title>
+	<!--[if lt IE 9]>
+<script type="text/javascript" src="//t1.daumcdn.net/cssjs/jquery/jquery-1.11.1.min.js"></script>
+<![endif]-->
+<!--[if gte IE 9]><!-->
+<script type="text/javascript" src="//t1.daumcdn.net/cssjs/jquery/jquery-2.1.1.min.js"></script>
+<!--<![endif]-->
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/jquery.cookie.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/jquery.validate.min.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/encyclopedia.common.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/jquery.lazyload.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/encyclopedia.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/encyclopedia.multimedia.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/suggest.pc.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/moment.min.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/daumtop_deco/socialshare/socialshare-3.0.1.js"></script>
+<script src="https://t1.daumcdn.net/kakao_js_sdk/v1/kakao.min.js"></script>
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/lib/word-break-keep-all.min.js"></script>
+
+<script type="text/javascript" src="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/js/tiara.js"></script>
+
+
+<script type="text/javascript">
+	document.domain = "daum.net";
+	var contextRoot = '';
+	var dev = false;
+	var device = 'PC';
+	var serviceTitle = "Daum 백과사전";
+
+	jQuery(document).ready(function() {
+		enc.init();
+
+		// 메뉴 펼침 처리
+		jQuery('a.btn_menu').click(function() {
+			jQuery('#daumWrap').toggleClass('open_menu');
+		});
+	});
+
+
+/*
+	var _tiq = 'undefined' !== typeof _tiq ? _tiq : []; // Global Variables
+	_tiq.push(['__setParam', 'svcdomain', '100.daum.net']);
+
+	_tiq.push(['__setConfig', { enableButton: true }]);
+	_tiq.push(['__setSection', 'sourceEntryList']);
+	_tiq.push(['__setPageName', 'sourceEntryList']);
+	_tiq.push(['__clickOn']);
+
+*/
+
+</script>
+
+<link rel="stylesheet" type="text/css" href="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/css/common.css">
+<link rel="stylesheet" type="text/css" href="//t1.daumcdn.net/encyclop/cssjs/a7bbfe9/css/top.css">
+
+
+</head>
+<body>
+<div id="daumIndex">
+	<a href="#daumContent">본문 바로가기</a>
+	<a href="#daumGnb">메뉴 바로가기</a>   
+</div>
+<div id="daumWrap" class="dic_type1 ">
+	<div id="daumHead" role="banner">
+	<div class="inner_head" style="position:relative">
+	<div class="wrap_head">
+		<h1>
+			<a href="https://www.daum.net/?nil_src=daum" target="_top" id="daumLogo">
+				<img src="//t1.daumcdn.net/language/img/dic-2024/m/logo_daum_260224.png" width="24" height="24" class="img_thumb" alt="Daum">
+			</a>
+			<a href="/" id="daumServiceLogo">
+				<img src="//t1.daumcdn.net/language/img/dic-2024/m/tit_encyclopedia.svg" width="35" height="22" class="img_thumb" alt="백과">
+			</a><!-- 2024-12-30 -->
+		</h1>
+		<h2 class="screen_out">검색</h2>
+		<form id="daumSearch" name="daumSearch" action="/search">
+			<fieldset class="fld_inside">
+				<legend class="screen_out">검색어 입력폼</legend>
+				<div id="box_searchbar" class="box_searchbar"><!-- 입력창 선택시 search_on 추가  -->
+					<input type="text" class="tf_keyword" id="qTop" name="q" value="" title="검색어 입력"  autocomplete="off" spellcheck="false"/>
+					<input type="hidden" name="section" value=""/>
+					<button id="daumBtnSearch" class="btn_gnb btn_search" type="submit"><span class="ir_wa">검색</span></button>
+				</div>
+			</fieldset>
+		</form>
+	</div>
+	<div id="daumGnb" role="navigation">
+		<h2 class="screen_out">백과사전 메인메뉴</h2>
+		<ul id="gnbMenu" class="gnb_dic100">
+						<li data-tiara-action-name="태그 보기">
+				<span class="link_gnb link_gnb1"><span class="ir_wa">카테고리</span></span>
+				<div class="gnb_sub gnb_theme">
+																																																												<div class="theme_sub theme_sub1">
+						<em class="subtit_dic100 tit_theme">라이프</em>
+						<ul class="list_sub">
+													<li><a class="link_sub" href="/group/30" data-tag_group_id="30">생활/여가</a></li>
+													<li><a class="link_sub" href="/group/10" data-tag_group_id="10">건강/의학</a></li>
+													<li><a class="link_sub" href="/group/27" data-tag_group_id="27">음식/요리</a></li>
+													<li><a class="link_sub" href="/group/31" data-tag_group_id="31">스포츠</a></li>
+													<li><a class="link_sub" href="/group/29" data-tag_group_id="29">여행</a></li>
+												</ul>
+					</div>
+																																	<div class="theme_sub theme_sub2">
+						<em class="subtit_dic100 tit_theme">사회</em>
+						<ul class="list_sub">
+													<li><a class="link_sub" href="/group/15" data-tag_group_id="15">사회일반</a></li>
+													<li><a class="link_sub" href="/group/36" data-tag_group_id="36">사회제도</a></li>
+													<li><a class="link_sub" href="/group/14" data-tag_group_id="14">정치</a></li>
+													<li><a class="link_sub" href="/group/17" data-tag_group_id="17">경제</a></li>
+													<li><a class="link_sub" href="/group/11" data-tag_group_id="11">법/법률</a></li>
+													<li><a class="link_sub" href="/group/18" data-tag_group_id="18">언론</a></li>
+													<li><a class="link_sub" href="/group/32" data-tag_group_id="32">지형/지리</a></li>
+													<li><a class="link_sub" href="/group/28" data-tag_group_id="28">기관/단체</a></li>
+													<li><a class="link_sub" href="/group/16" data-tag_group_id="16">국제/외교</a></li>
+													<li><a class="link_sub" href="/group/7" data-tag_group_id="7">국내지역</a></li>
+													<li><a class="link_sub" href="/group/8" data-tag_group_id="8">해외지역</a></li>
+												</ul>
+					</div>
+																																	<div class="theme_sub theme_sub3">
+						<em class="subtit_dic100 tit_theme">인문</em>
+						<ul class="list_sub">
+													<li><a class="link_sub" href="/group/13" data-tag_group_id="13">인문 일반</a></li>
+													<li><a class="link_sub" href="/group/5" data-tag_group_id="5">역사</a></li>
+													<li><a class="link_sub" href="/group/6" data-tag_group_id="6">철학/심리</a></li>
+													<li><a class="link_sub" href="/group/26" data-tag_group_id="26">종교</a></li>
+													<li><a class="link_sub" href="/group/38" data-tag_group_id="38">언어</a></li>
+													<li><a class="link_sub" href="/group/19" data-tag_group_id="19">문학</a></li>
+												</ul>
+					</div>
+																																	<div class="theme_sub theme_sub4">
+						<em class="subtit_dic100 tit_theme">과학</em>
+						<ul class="list_sub">
+													<li><a class="link_sub" href="/group/24" data-tag_group_id="24">과학 일반</a></li>
+													<li><a class="link_sub" href="/group/51" data-tag_group_id="51">자연과학</a></li>
+													<li><a class="link_sub" href="/group/52" data-tag_group_id="52">공학/기술</a></li>
+													<li><a class="link_sub" href="/group/2" data-tag_group_id="2">동물</a></li>
+													<li><a class="link_sub" href="/group/3" data-tag_group_id="3">식물</a></li>
+												</ul>
+					</div>
+																																	<div class="theme_sub theme_sub5">
+						<em class="subtit_dic100 tit_theme">문화</em>
+						<ul class="list_sub">
+													<li><a class="link_sub" href="/group/37" data-tag_group_id="37">문화 일반</a></li>
+													<li><a class="link_sub" href="/group/33" data-tag_group_id="33">대중문화</a></li>
+													<li><a class="link_sub" href="/group/12" data-tag_group_id="12">문화유산</a></li>
+													<li><a class="link_sub" href="/group/20" data-tag_group_id="20">음악</a></li>
+													<li><a class="link_sub" href="/group/21" data-tag_group_id="21">미술</a></li>
+													<li><a class="link_sub" href="/group/22" data-tag_group_id="22">무용</a></li>
+													<li><a class="link_sub" href="/group/23" data-tag_group_id="23">건축</a></li>
+												</ul>
+					</div>
+																																																						</div><!-- //gnb_sub -->
+			</li>
+			<li data-tiara-action-name="추천백과 보기">
+				<span class="link_gnb link_gnb2"><span class="ir_wa">추천백과</span></span>
+				<div class="gnb_sub">
+					<ul class="list_sub">
+																		<li  class="item_odd" ><a href="/book/842" class="link_sub">e약은요</a></li>
+																								<li ><a href="/book/224" class="link_sub">텃밭가꾸기</a></li>
+																								<li  class="item_odd" ><a href="/book/834" class="link_sub">서울대학교치과병원 치의학백과</a></li>
+																								<li ><a href="/book/840" class="link_sub">경제금융용어 700선</a></li>
+																								<li  class="item_odd" ><a href="/book/844" class="link_sub">식품 안전이슈 20가지</a></li>
+																								<li ><a href="/book/825" class="link_sub">지식재산권 용어 사전</a></li>
+																								<li  class="item_odd" ><a href="/book/773" class="link_sub">뒤죽박죽 경제상식</a></li>
+																								<li ><a href="/book/791" class="link_sub">한국독립운동 인명사전</a></li>
+																								<li  class="item_odd" ><a href="/book/829" class="link_sub">세계문학전집</a></li>
+																								<li ><a href="/book/170" class="link_sub">과학향기</a></li>
+																								<li  class="item_odd" ><a href="/series/14" class="link_sub">세계문학사전 100</a></li>
+																								<li ><a href="/book/664" class="link_sub">국가건강정보포털</a></li>
+																								<li  class="item_odd" ><a href="/book/535" class="link_sub">스포츠백과</a></li>
+																								<li ><a href="/book/624" class="link_sub">한국민족문화대백과사전</a></li>
+																	</ul>
+					<span class="bg_subgnb subgnb_bot"></span>
+				</div><!-- //gnb_sub -->
+			</li>
+		</ul>
+		<!--//gnc_dic100 -->
+	</div>
+    <div id="wrapMinidaum"></div> <!-- 2016-03-04 위치이동 -->
+    <script type="text/javascript">
+        var minidaum_options = {
+            // logout 시 return url 변경 여부 flag : default: false - 다음탑으로 이동
+            enableLogoutRetun: false, // false - 다음탑으로 이동, true - 현재페이지 혹은 returnUrl 값으로 이동
+            returnUrl: '', // default - 현재페이지(window.location.href)
+
+            // 실시간 이슈 사용 여부, default: false
+            disableHotissue: true, // false일 경우 사용, true일 경우 미사용
+
+            // 로고 사용 여부, default: false
+            disableLogo: true, // false일 경우 사용, true일 경우 미사용
+
+            // 티아라 사용 여부, default: false
+            disableTracker: true, // false일 경우 사용, true일 경우 미사용
+
+            // 플래시에 의한 레이어 가림 현상 방지 사용 여부, default: false
+            enableShield: false // false일 경우 미사용, true일 경우 사용
+        }
+        // jQuery('.link_daumdic').show();
+    </script>
+	<script src="//go.daum.net/minidaum_pc.daum" charset="utf-8" type="text/javascript" async defer></script>
+
+</div><!--//inner_head -->
+
+<script type="text/javascript">
+
+rudolph.Service.init();
+rudolph.template.RequestString = '&q=KEYWORD&cate=enc';
+
+window.suggestInstance = rudolph.Service.add("qTop", "box_searchbar", "https://suggest.dic.daum.net", "/encyclopedia/v1/search.json?", "suggestInstance.dataModel.forceLoadComplete", true);
+window.suggestInstance.setEncodeKeyword('utf_in_out').setForm(document.daumSearch);
+window.suggestInstance.setBeforeSubmitFunc(function(form){form.submit();});
+window.suggestInstance.setInputFocus('load');
+</script>	</div><!-- // daumHead -->
+	<hr class="hide">
+	<a name="top"></a>
+	<div id="daumContent" role="main">
+	<div id="cMain">
+		<div id="mArticle" class="wrap_view">
+			<h2 id="daumBody" class="screen_out">도서 전체항목</h2>
+			<div class="info_register">
+					<div class="intro_register info_book">
+		<div class="inner_intro">
+						<div class="thumb_intro thumb_intro_without_border"><img src="https://t1.daumcdn.net/thumb/T100x100/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fbook%2FJcwwHQP3ILJJlnfvUKCAaCINA9gj8AF4uiUvk2HI%3Ft%3D1781744400000" class="img_thumb" alt="세계문학전집"></div>
+			<div class="cont_intro">
+				<h3 class="tit_intro"><span class="link_intro">세계문학전집&nbsp;</span></h3>
+				<p class="desc_intro">
+					수백 년에 걸쳐 수많은 사람들이 찾아 읽는 고전에는 시대와 장소를 초월하는 지식과 지혜가 담겨 있다. 민음사 세계문학전집은 고대 그리스 시대부터 20세기까지, 유럽에서부터 중남미와 아시아까지, 오비디우스와 셰익스.. 				</p>
+								<span class="txt_source"><span class="screen_out">출판사</span>민음사</span>			</div>
+		</div><!-- //inner_intro -->
+	</div><!-- //intro_register -->				<div class="menu_addons">
+					<h3 class="tit_addons">'세계문학전집' 항목</h3> <span class="num_addons">112건</span>
+					<strong class="screen_out">나열 순서 선택</strong>
+					<ul class="list_addons">
+												<li class="on"><a href="/book/829/list?sort=vcnt" class="link_order">주간조회순</a><span class="txt_bar">|</span></li><!-- on 클래쓰 추가시 활성화 -->
+						<li ><a href="/book/829/list?sort=name" class="link_order">가나다순</a></li>
+					</ul>
+					
+				</div><!-- //menu_addons -->
+				<h3 class="screen_out">조회순 표제어 목록</h3><!-- 목차순 선택시 -> 목차 목록 텍스트 변경 필요 -->
+									<ul class="list_register">
+														<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900052"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FVjCKp9PW4GqlXJXWsa9QTA4XN1zrOM2eYcBhmmTy%3Ft%3D1587442778000" class="img_thumb" alt="죄와 벌"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900052"  class="link_register">죄와 벌 (Преступление и наказание)</a>
+														</strong>
+    							        											<span class="desc_register">이성의 광기 속으로 침잠하는 자폐적 인간, 고뇌하는 청춘의 전형 '라스콜리니코프'. 20세기 문학, 철학, 심리학에 하나의 '사건'으로 기록..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900025"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FYDpJbt5LpiHzSaedaftYqdKLEtoqxCD1dyN4Xlio%3Ft%3D1587442777000" class="img_thumb" alt="무진기행"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900025"  class="link_register">무진기행 </a>
+														</strong>
+    							        											<span class="desc_register">한국 문학의 새로운 가능성을 열어 준 첫 한글세대 소설가 김승옥. 근대인의 일상과 탈일상을 감각적으로 표현해낸 그의 대표 단편 10편. 김승..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900035"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2F2CTtEfB7GWHu49Vr660d4JUOYPs0DZDGKE8FnZD3%3Ft%3D1587442777000" class="img_thumb" alt="안나 카레니나"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900035"  class="link_register">안나 카레니나 (Анна Каренина)</a>
+														</strong>
+    							        											<span class="desc_register">19세기 러시아가 낳은 위대한 예술가 톨스토이, 그가 남긴 최고의 리얼리즘 소설 위선, 질투, 신념, 욕망, 사랑 등 인간의 감정과 결혼, ..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900087"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FNwjrFMHtoMDVMOxnuDlpsvSTEF62dqa5eIkOBbdi%3Ft%3D1590373576000" class="img_thumb" alt="동물농장"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900087"  class="link_register">동물농장 (Animal Farm)</a>
+														</strong>
+    							        											<span class="desc_register">정치권력을 부패하게 하는 근본적 위험과 모순에 대한 빼어난 우화 20세기 영미 문학의 가장 중요한 작가 조지 오웰의 기념비적 풍자 소설 『동..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900060"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2F7EPGTVZL5dGUrld8DJJoZCvX99qyuwIvotjRC9VZ%3Ft%3D1587442778000" class="img_thumb" alt="레 미제라블"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900060"  class="link_register">레 미제라블 (Les Miserables)</a>
+														</strong>
+    							        											<span class="desc_register">자기희생과 속죄를 통해 성자로 거듭나는 한 인간의 거룩한 이야기. 역사, 사회, 철학, 종교, 인간사의 모든 것을 축적한 세기의 걸작. '불..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/159" class="link_tag">작품</a>,										<a href="/tag/210" class="link_tag">소설</a>,										<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900032"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FFrVa7Og7zO2TLkwq38P1m4W5NMUOyWuir9ViN7Xn%3Ft%3D1587442777000" class="img_thumb" alt="카타리나 블룸의 잃어버린 명예"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900032"  class="link_register">카타리나 블룸의 잃어버린 명예 </a>
+														</strong>
+    							        											<span class="desc_register">노벨 문학상 수상 작가 하인리히 뵐의 문제작 황색 언론에 의해 처참하게 유린당한 한 개인의 명예에 관한 보고서 『카타리나 블룸의 잃어버린 명..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900083"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FCvKq294HDUydVJPW7yqiZSlKgQ9MufVr8tBMQR6K%3Ft%3D1587442778000" class="img_thumb" alt="닥터 지바고"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900083"  class="link_register">닥터 지바고 (Доктор Живаго)</a>
+														</strong>
+    							        											<span class="desc_register">러시아 문학의 황금기를 계승한 천재 시인, 파스테르나크. 20세기 초 혁명의 시대, 유폐된 지식인의 고백이자 시어로 쓴 연애 소설. 보리스 ..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/210" class="link_tag">소설</a>,										<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900043"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2Fq17LCsxLIw69ZYxcKwj3nWRbiHtVqQFpJzoFVKX6%3Ft%3D1587442778000" class="img_thumb" alt="이방인"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900043"  class="link_register">이방인 (L’Etranger)</a>
+														</strong>
+    							        											<span class="desc_register">20세기의 지성이자 실존주의 문학의 대표 작가, 알베르 카뮈. 억압적인 관습과 부조리를 고발하며 영원한 신화의 반열에 오른 작품. 1942년..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900100"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FmBN0k0trrMZ5xpesOzAjDkTa41qdyunK745HYyiJ%3Ft%3D1594010972000" class="img_thumb" alt="구운몽"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900100"  class="link_register">구운몽 (九雲夢)</a>
+														</strong>
+    							        											<span class="desc_register">환몽 소설의 효시이자 시대마다 재생산되는 환상 문학의 원형 홍길동전과 함께 본격적인 소설 문학을 확립한 한국 고전의 정수 아홉개의 구름, 구..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900086"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FbOvVRGCjf70B6LRIvtPbhn8HdWXlwRZOMWwzRBKe%3Ft%3D1590373485000" class="img_thumb" alt="변신 ・ 시골의사"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900086"  class="link_register">변신 ・ 시골의사 (Die Verwandlung ・ Ein Landarzt)</a>
+														</strong>
+    							        											<span class="desc_register">20세기 문학의 선구자 카프카, 현대 문학의 신화가 된 불멸의 단편들! 불확실한 세계 속에 갇힌 소시민의 불안과 절망 20세기 문학의 한 특..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900085"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2Fpba7xojsThDcMnKZYNLfBArgeqnJeRDT4Ce9EdoQ%3Ft%3D1590373121000" class="img_thumb" alt="햄릿"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900085"  class="link_register">햄릿 (Hamlet)</a>
+														</strong>
+    							        											<span class="desc_register">있음이냐 없음이냐, 그 간극에서 존재의 비극을 탐색한 극문학의 정수 서구 문학사에 한 획을 그은 셰익스피어 4대 비극 중의 백미 셰익스피어의..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900026"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2F79NWcwq4ON7GlQDzydAwMY1pbVcqAgMnkPWJYZNt%3Ft%3D1587442777000" class="img_thumb" alt="카라마조프 가의 형제들"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900026"  class="link_register">카라마조프 가의 형제들 (Братья Карамазовы)</a>
+														</strong>
+    							        											<span class="desc_register">도스토예프스키 마지막 소설이자 최고의 소설 ‘잔인한 천재’ 도스토예프스키 문학의 정점 무수한 작가, 철학자, 심리학자들이 도스토예프스키에 대..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900079"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FOa36hi1VgjZmZPCxoeOMMcgSHlzxK4at2BWlLsVB%3Ft%3D1587442778000" class="img_thumb" alt="전쟁과 평화"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900079"  class="link_register">전쟁과 평화 (Война и мир)</a>
+														</strong>
+    							        											<span class="desc_register">19세기 러시아가 낳은 위대한 인간, 톨스토이가 창조한 현대의 『일리아스』. 역사와 삶, 영웅과 민중, 힘과 숭고를 거쳐 사랑을 통해 성장하..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>,										<a href="/tag/442" class="link_tag">문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900109"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FKanGftgNX3RH4eVuEYzBOCqL75hxdRcWfXJRyBuf%3Ft%3D1594097814000" class="img_thumb" alt="누구를 위하여 종은 울리나"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900109"  class="link_register">누구를 위하여 종은 울리나  (For Whom the Bell Tolls)</a>
+														</strong>
+    							        											<span class="desc_register">노벨 문학상, 퓰리처상 수상 작가이자 20세기 미국 문학을 개척한 어니스트 헤밍웨이 부정에서 긍정으로, 비관주의에서 낙관주의로, 개인주의에서..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900104"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FUwQ0Bv0VLPHdASIcQp6JHfwhbtpiUh1wd8t5ds64%3Ft%3D1594081023000" class="img_thumb" alt="포스트맨은 벨을 두 번 울린다"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900104"  class="link_register">포스트맨은 벨을 두 번 울린다 (The Postman Always Rings Twice)</a>
+														</strong>
+    							        											<span class="desc_register">어두운 현실을 있는 그대로 그려 낸 '누아르 소설'의 시작 욕정과 탐욕으로 가득한 당시 사회를 냉철하게 포착한 미국 하드보일드 문학의 대가 ..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900055"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FhXhwfjx6En6sBKRI3KElJa9AbiKg48Y36DzDkoqD%3Ft%3D1587442778000" class="img_thumb" alt="데카메론"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900055"  class="link_register">데카메론 (Decameron)</a>
+														</strong>
+    							        											<span class="desc_register">죽음의 재앙에 맞서 욕망과 쾌락, 현재적 삶을 긍정하는 유쾌한 ‘인곡(人曲)’ 초서, 셰익스피어 등 세기의 문호들에게 영감을 준 이탈리아 대..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900090"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2F7c1Szi9oUVEsgIFQX8sl5MwvZujE80yXTDDBicQ5%3Ft%3D1590373934000" class="img_thumb" alt="1984"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900090"  class="link_register">1984 (Nineteen Eighty-Four)</a>
+														</strong>
+    							        											<span class="desc_register">21세기, 고도의 정보사회에 던지는 조지 오웰의 경고 거대한 지배 체제하에 놓인 개인은 어떻게 저항하고 어떻게 파멸해 가는가 『1984』는&..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900067"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FWn1RAvYGfk1ealBhtPyU537qxOJz0zk4YGou7izl%3Ft%3D1587442778000" class="img_thumb" alt="여자의 일생"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900067"  class="link_register">여자의 일생 (Une Vie)</a>
+														</strong>
+    							        											<span class="desc_register">발자크, 플로베르와 더불어 19세기 프랑스 문학을 주도한 모파상의 대표 장편 소설. 꿈 많던 한 지방 귀족 여인이 겪는 인생의 명암을 적나라..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900093"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FfzbIPs2OkKqKKt2uQsGTQfYxSwaNaAsPJkChqkCw%3Ft%3D1590374608000" class="img_thumb" alt="무정"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900093"  class="link_register">무정 (無情)</a>
+														</strong>
+    							        											<span class="desc_register">폭발적 인기와 논란을 불러일으킨 한국 최초의 근대 장편소설이자 연애 소설 연애를 둘러싼 ‘사랑’과 ‘욕망’, ‘질투’를 솔직하게 드러낸 당대..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+									<li>
+			<div class="cont_list">
+										    				    				<a href="/encyclopedia/view/212XX82900089"  class="thumb_register"><img src="https://t1.daumcdn.net/thumb/S110x75/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fencyclop%2Fm212%2FR5oaOb54lRTFcJRaVh5IxxW3Fx3xtkqPJtWEeXFn%3Ft%3D1590373855000" class="img_thumb" alt="수레바퀴 아래서"><span class="thumb_frame"></span></a>
+    															<strong class="tit_register">
+					<a href="/encyclopedia/view/212XX82900089"  class="link_register">수레바퀴 아래서 (Unterm Rad)</a>
+														</strong>
+    							        											<span class="desc_register">고루하고 위선적인 권위에 희생된 순수한 소년의 비극 개인의 창의성과 자유로운 의지를 짓밟는 제도와 교육에 대한 비판 『수레바퀴 아래서』는 헤..</span>
+				
+				<div class="wrap_source">
+									<span class="screen_out">태그</span>
+																				<a href="/tag/320" class="link_tag">세계문학</a>													
+												</div>
+			</div>
+		</li>
+						</ul><!-- //list_register -->
+
+														<div class="paging_comm">
+		<span class="inner_pages">
+                                        			<span class="ico_btn btn_prev">이전페이지 없음</span>
+                                        	<span class="screen_out">현재페이지</span><em class="link_page"><span class="inner_page">1</span></em>
+                                				<a class="link_page" href="/book/829/list?sort=vcnt&index=&page=2"><span class="inner_page">2</span></a>
+                                				<a class="link_page" href="/book/829/list?sort=vcnt&index=&page=3"><span class="inner_page">3</span></a>
+                                				<a class="link_page" href="/book/829/list?sort=vcnt&index=&page=4"><span class="inner_page">4</span></a>
+                                				<a class="link_page" href="/book/829/list?sort=vcnt&index=&page=5"><span class="inner_page">5</span></a>
+                                				<a class="link_page" href="/book/829/list?sort=vcnt&index=&page=6"><span class="inner_page">6</span></a>
+                            			<span class="ico_btn btn_next">다음페이지 없음</span>
+				</span>
+	</div>
+	    							</div><!-- //info_register -->
+		</div><!--// mArticle -->
+	</div><!-- // cMain -->
+	<div class="cl_b"></div>
+</div>
+	<hr class="hide">
+
+<div id="daumFoot" class="footer_comm" role="contentinfo">
+    <h2 class="screen_out">서비스 이용정보</h2>
+		<a href="https://policy.daum.net/policy/info" target="_blank" class="link_info">
+				Daum 서비스 이용약관
+		</a>
+		| <a href="https://cs.daum.net/redbell/top.html" target="_blank" class="link_info">권리침해신고</a> | <a href="https://cs.daum.net/faq/28/4349.html" target="_blank" class="link_info">사전 고객센터</a> | <a href="https://cs.daum.net/question/28.html" target="_blank" class="link_info">사전 문의하기</a>
+
+		<small class="txt_copyright">ⓒ <a href="https://axzcorp.com" class="link_daum" title="AXZ Corp. 바로가기">AXZ Corp. </a></small>
+		<p class="desc_footer">위 내용에 대한 저작권 및 법적 책임은 자료 제공사 또는 글쓴이에 있으며 axz의 입장과 다를 수 있습니다.</p>
+
+</div>
+	</div>
+</body>
+</html>

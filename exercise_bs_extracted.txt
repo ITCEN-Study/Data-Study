@@ -1,0 +1,36 @@
+1. h1 태그의 콘텐츠:
+HTML의 링크 태그
+
+2. 텍스트 형식으로 내용을 가지고 있는 <a> 태그의 콘텐츠와 href 속성값:
+World Wide Consortium : http://www.w3.org/
+Java Page : http://java.sun.com/
+Python Page : http://www.python.org/
+Web Client 기술 학습 : http://www.w3schools.com/
+
+3. img 태그의 src 속성값:
+http://unico2013.dothome.co.kr/image/duke.jpg
+
+4. 첫 번째 h2 태그의 콘텐츠:
+좋아하는 색
+
+5. <ul> 태그의 자식 태그들 중 style 속성의 값이 green으로 끝나는 태그의 콘텐츠:
+녹색
+
+6. 두 번째 h2 태그의 콘텐츠:
+먹고싶은 음식
+
+7. ol 태그의 모든 자식 태그들의 콘텐츠:
+짜장면
+냉면
+돈까스
+갈비
+
+8. table 태그의 모든 자손 태그들의 콘텐츠:
+둘리, 또치, 도우너, 케라토사우루스, 타조, 외계인, 도봉구 쌍문동, 아프리카, 깐따삐아 별
+
+9. name이라는 클래스 속성을 갖는 tr 태그의 콘텐츠:
+둘리 또치 도우너
+
+10. target이라는 아이디 속성을 갖는 td 태그의 콘텐츠:
+아프리카
+

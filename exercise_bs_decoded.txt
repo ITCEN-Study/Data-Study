@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>HTML 학습</title>
+</head>
+<body>
+<h1>HTML의 링크 태그</h1>
+<hr>
+<a href="http://www.w3.org/">World Wide Consortium</a>
+<a href="http://java.sun.com/">Java Page</a>
+<a href="http://www.python.org/">Python Page</a>
+<a href="http://www.w3schools.com/">Web Client 기술 학습</a>
+<hr>
+<a href="http://java.sun.com/">
+                  <img src="http://unico2013.dothome.co.kr/image/duke.jpg" width="100"></a>
+<h2>좋아하는 색</h2>
+<ul>
+<li style="color:blue">파란색</li>
+<li style="color:yellow">노란색</li>
+<li style="color:green">녹색</li>
+<li style="color:orange">주황색</li>
+</ul>
+<h2>먹고싶은 음식</h2>
+<ol>
+<li>짜장면</li>
+<li>냉면</li>
+<li>돈까스</li>
+<li>갈비</li>
+</ol>
+<table border="1">
+<tr class='name'><th>둘리</th><th>또치</th><th>도우너</th></tr>
+<tr><td>케라토사우루스</td><td>타조</td><td>외계인</td></tr>
+<tr><td>도봉구 쌍문동</td><td id='target'>아프리카</td><td>깐따삐아 별</td></tr>
+</table>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
